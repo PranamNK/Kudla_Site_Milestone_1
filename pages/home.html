@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakshina Kannada Tourism | Home</title>
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/theme.css" />
+  <link rel="stylesheet" href="../css/home.css" />
+  <link rel="stylesheet" href="../css/navbar.css"/>
+</head>
+<body>
+
+
+  <!-- PLACES SECTION -->
+  <section class="places-slider">
+    <h2 class="section-title">Hidden Gems of Dakshina Kannada</h2>
+    <p class="section-subtitle">
+      Explore breathtaking destinations that reflect the essence of the coast and Western Ghats.
+    </p>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <div class="slide-card">
+            <img src="https://static.wixstatic.com/media/2332e7_7a202820e7d54bc29bd2cd1116afa0b3~mv2.jpg/v1/fill/w_493,h_608,al_c,q_80,enc_avif,quality_auto/2332e7_7a202820e7d54bc29bd2cd1116afa0b3~mv2.jpg" alt="St. Mary's Island">
+            <div class="info">
+              <h3>St. Mary’s Island</h3>
+              <p>Famous for its rare hexagonal basaltic rocks and calm turquoise waters.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <div class="slide-card">
+            <img src="https://s7ap1.scene7.com/is/image/incredibleindia/kadri-manjunatha-temple-mangalore-karnataka-2-attr-hero?qlt=82&ts=1726722417435" alt="Kadri Temple">
+            <div class="info">
+              <h3>Kadri Manjunatha Temple</h3>
+              <p>An ancient temple with deep cultural and spiritual roots in Mangalore.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <div class="slide-card">
+            <img src="https://www.bekaltourism.com/img/bekal-fe.jpg" alt="Bekal Fort">
+            <div class="info">
+              <h3>Bekal Fort</h3>
+              <p>The majestic fort that guards the coast, blending history with scenic beauty.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 4 -->
+         <div class="swiper-slide">
+          <div class="slide-card">
+            <img src="https://karnatakatourism.org/wp-content/uploads/2020/06/Panambur-Beach-800x450-1.jpg" alt="Panambur Beach">
+            <div class="info">
+              <h3>Panambur Beach</h3>
+              <p>A very popular and well-connected beach on the Arabian Sea shore of Mangalore, famous for its golden sand, water-sports (jet-ski, banana ride, parasailing) and beautiful sunsets.</p>
+            </div>
+          </div>
+        </div>
+        <!-- Slide 5 -->
+         <div class="swiper-slide">
+          <div class="slide-card">
+            <img src="https://mangalurusmartcity.net/contents/799555.364437194-1188871.35258662.jpg" alt="Gokarnath Temple">
+            <div class="info">
+              <h3>Kudroli Gokarnath Temple</h3>
+              <p>Also called the Gokarnanatheshwara Temple. A prominent Hindu temple in Mangalore dedicated to Lord Shiva (in the form of Gokarnanatha), built in early 20th century with Dravidian architecture.</p>
+            </div>
+          </div>
+        </div>  
+        <!-- slide 6 -->
+         <div class="swiper-slide">
+          <div class="slide-card">
+            <img src="https://www.joinpaperplanes.com/wp-content/uploads/2023/08/Murals-of-St-Aloysius-Chapel-%E2%80%94-Altar-1024x683.png" alt="St. Aloysius Chapelt">
+            <div class="info">
+              <h3>St. Aloysius Chapelt</h3>
+              <p>A stunning chapel in Mangalore known for its beautiful fresco-paintings and interiors, a key attraction for art & history lovers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </section>
+
+  <!-- place info -->
+   <section id="destination-highlight" class="destination-highlight">
+  <div class="destination-container">
+    <div class="destination-text">
+      <h2 id="info-title">St. Mary’s Island</h2>
+      <a id="info-location" href="https://www.google.com/maps?q=St.+Mary’s+Island" target="_blank" class="location-link">
+        <i class="fas fa-map-marker-alt"></i> Malpe, Karnataka
+      </a>
+      <p id="info-desc">
+        Famous for its rare hexagonal basaltic rocks and calm turquoise waters that make it one of the most stunning island experiences on the Karnataka coast. Visitors often explore its unique formations, enjoy the breezy shore, and witness a calm sunset that paints the sea golden.
+      </p>
+      <button id="view-all-btn" class="view-all-btn" onclick="window.location.href='place-details.html'">
+        View All Places
+      </button>
+    </div>
+
+    <div class="destination-images">
+      <img id="main-img" src="https://static.wixstatic.com/media/2332e7_7a202820e7d54bc29bd2cd1116afa0b3~mv2.jpg" alt="Main Place" class="main-image">
+      <img id="overlay-img1" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Overlay 1" class="overlay-image overlay1">
+      <img id="overlay-img2" src="https://images.unsplash.com/photo-1493558103817-58b2924bce98" alt="Overlay 2" class="overlay-image overlay2">
+    </div>
+  </div>
+</section>
+
+
+
+
+  <footer>
+    <p>© 2025 Dakshina Kannada Tourism | Crafted with ❤️</p>
+  </footer>
+
+  <!-- Swiper JS -->
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="../js/home.js"></script>
+  <script src="https://kit.fontawesome.com/a2e0e9c6c0.js" crossorigin="anonymous"></script>
+  <script src="../js/include-navbar.js"></script>
+</body>
+</html>

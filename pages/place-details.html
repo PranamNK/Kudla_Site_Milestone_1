@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Place Details | Dakshina Kannada Tourism</title>
+
+  <link rel="stylesheet" href="../css/theme.css" />
+  <link rel="stylesheet" href="../css/navbar.css" />
+  <link rel="stylesheet" href="../css/place-details.css" />
+</head>
+<body>
+  <div id="navbar-container"></div>
+
+  <section class="place-hero">
+    <img id="hero-img" src="" alt="Place Image" />
+    <div class="hero-overlay">
+      <h1 id="hero-title">Loading...</h1>
+      <p id="hero-tagline"></p>
+    </div>
+  </section>
+
+  <section class="details-section">
+    <div class="content-container">
+      <div class="about" id="place-desc">Loading details...</div>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <h2>Gallery</h2>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section class="map-section">
+    <h2>Location</h2>
+    <iframe id="place-map" allowfullscreen loading="lazy"></iframe>
+  </section>
+
+  <script src="../js/include-navbar.js"></script>
+  <script src="../js/place-details.js"></script>
+</body>
+</html>

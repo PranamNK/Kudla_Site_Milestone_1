@@ -1,0 +1,84 @@
+.hero {
+  height: 100vh;
+   background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url("https://www.hdwallpapers.in/download/ocean_waves_palm_trees_on_beach_sand_in_light_yellow_sky_background_during_sunset_4k_hd_sunset-HD.jpg");
+  background-repeat: no-repeat; 
+  background-size: cover; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  font-family: var(--font-sub);
+}
+
+.scroll-btn {
+  background: #fff;
+  color: var(--orange-dark);
+  border: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 30px;
+  font-family: var(--font-sub);
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 1.5rem;
+  transition: 0.3s;
+}
+.scroll-btn:hover {
+  background: var(--orange-dark);
+  color: #fff;
+}
+
+.login-section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.login-section h2 {
+  font-family: var(--font-heading);
+  margin-bottom: 1rem;
+  color: var(--orange-dark);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+}
+
+.login-form input {
+  margin-bottom: 1rem;
+  padding: 0.7rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.login-btn {
+  background: var(--orange-mid);
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  font-family: var(--font-sub);
+  cursor: pointer;
+  transition: 0.3s;
+}
+.login-btn:hover {
+  background: var(--orange-dark);
+}

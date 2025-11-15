@@ -1,0 +1,10 @@
+:root {
+  --yellow: #F7FD04;
+  --orange-light: #F9B208;
+  --orange-mid: #F98404;
+  --orange-dark: #FC5404;
+  --bg-dark: #0e0e0e;
+  --text-light: #fff;
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Poppins', sans-serif;
+}
