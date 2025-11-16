@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "name": "Bhoota Kola",
+    "month": "Year-round (peak: Mar–Jun)",
+    "location_short": "Tulunadu villages (Dakshina Kannada)",
+    "mapQuery": "Bhoota Kola Tulunadu",
+    "hero": "https://akm-img-a-in.tosshub.com/sites/dailyo//resources/202210/1200-9181022034959.jpeg",
+    "gallery": [
+      "https://akm-img-a-in.tosshub.com/sites/dailyo//resources/202210/1200-9181022034959.jpeg",
+      "https://live.staticflickr.com/6143/5989863081_ce64f327d2_b.jpg"
+    ],
+    "teaser": "An ancient spirit dance where performers become medium for local deities — a ritual of trance, music, and community.",
+    "description": "Bhoota Kola is a ritual-drama native to Tulunadu where performers embody local spirits to bless villages and settle disputes. The performance is a complex blend of drumming, dance, makeup and costume.",
+    "story": "<p>Bhoota Kola is not simply theatre; it is a living act of devotion that transforms ordinary men into embodiments of power and memory. As night deepens, drums call the village together — the painted performers ritualize ancient stories, invoke protection, and deliver counsel in shimmering half-voice. A visitor who watches respectfully will notice the way the community breathes with the performance: offerings are shared, prayers murmured, children watch with wide eyes, and elders nod as if reaffirming lines from their own lives. The ritual's visual language — masks, metal ornaments, painted faces — is as important as its voice. To stand near a Bhoota Kola is to feel the past and present fuse: songs older than living memory continue to shape the small decisions of daily life.</p><p>Though rooted in local belief, Bhoota Kola has a humanism that crosses cultural walls: it is a method of social healing, conflict resolution and storytelling. The performers, and the families that maintain the traditions, guard the rhythms and rules tightly, making each performance a rare, potent experience.</p>"
+  },
+  {
+    "id": 2,
+    "name": "Kambala (Buffalo Racing)",
+    "month": "Nov – Mar (seasonal)",
+    "location_short": "Fields around Dakshina Kannada & Udupi",
+    "mapQuery": "Kambala Dakshina Kannada",
+    "hero": "https://utsav.gov.in/public/uploads/event_picture_image/event_520/1657356169943929498.jpg",
+    "gallery": [
+      "https://utsav.gov.in/public/uploads/event_picture_image/event_520/1657356169943929498.jpg",
+      "https://utsav.gov.in/public/uploads/event_picture_image/event_520/16573561791505320411.jpg"
+    ],
+    "teaser": "The raw exhilaration of two buffaloes and a rider racing across a wet paddy track under cheering crowds.",
+    "description": "Kambala is a tradition of speed, mud and contest where pairs of buffaloes pull a ploughed sled across a waterlogged track.",
+    "story": "<p>Kambala feels like an orchestra of mud and roar. Early mornings fill with the smell of wet earth and the focused ritual of tending buffaloes. On race days, village fields transform into temporary arenas where farmers, youth and families gather to test speed and skill. The contest is both athletic and ceremonial: the buffaloes are prepared carefully, adorned lightly, and run with impressive coordination. The riders’ call, the sound of pounding hooves, and the cheering crowd create a sensory rush that is difficult to forget.</p><p>For outsiders, Kambala offers a glimpse of how agrarian life turns sport into ritual — a celebration of community, a way to mark seasons and harvest cycles, and a living tradition where generations teach each other techniques and stories. While modern debates about animal welfare have shaped recent regulations, the cultural significance of Kambala remains a powerful thread in the social fabric of coastal Karnataka.</p>"
+  },
+  {
+    "id": 3,
+    "name": "Kodial Theru (Procession of Mangalore)",
+    "month": "Varies (major events around temple festivals)",
+    "location_short": "Mangalore — city processions",
+    "mapQuery": "Kodial Theru Mangalore procession",
+    "hero": "https://www.mangaloretoday.com/upimages/car-festival-29jn23-dis.jpg",
+    "gallery": [
+      "https://www.mangaloretoday.com/upimages/car-festival-29jn23-dis.jpg",
+      "https://coastaltimesnews.wordpress.com/wp-content/uploads/2012/01/car-festival.jpg"
+    ],
+    "teaser": "A city-wide procession of deities, music and brilliantly lit floats — Kodial Theru brings Mangalore to the streets.",
+    "description": "Kodial Theru is the public face of several temple festivals in Mangalore where chariots and processions fill the streets with music, devotion, and spectacle.",
+    "story": "<p>Kodial Theru is an expression of civic devotion: streets that usually hum with city life are claimed by processions that weave between shops and markets. The procession is a choreography of faith — priests, musicians and lay participants move together, carrying icons and offerings, while the crowd offers a living soundtrack of shouts, drums and songs. The experience is civic and spiritual simultaneously; everyone present feels part of a larger chorus. For visitors, Kodial Theru is an opportunity to witness Mangalore's communal life at full volume.</p><p>The pageantry, the colours and the conversations that break out in the crowd are as important as the procession itself: street vendors serve seasonal sweets, neighbors exchange news, and elders recount the history of the route. The festival is where public memory and private devotion meet in a glowing, noisy dialogue.</p>"
+  },
+  {
+    "id": 4,
+    "name": "Dasara (Kudroli & City Celebrations)",
+    "month": "September / October",
+    "location_short": "Kudroli Gokarnanath Temple & city",
+    "mapQuery": "Kudroli Gokarnanath Temple Dasara",
+    "hero": "https://th-i.thgim.com/public/incoming/1xejwm/article68714731.ece/alternates/FREE_1200/04_mn%20Dasara%20at%20Kudroli%20%201.JPG",
+    "gallery": [
+      "https://th-i.thgim.com/public/incoming/1xejwm/article68714731.ece/alternates/FREE_1200/04_mn%20Dasara%20at%20Kudroli%20%201.JPG",
+      "https://d3jde0c4xcko0v.cloudfront.net/production/21-09-25/news/60g437w9mft6vyj6Kudroli%20dasara.webp"
+    ],
+    "teaser": "Lights, devotion and cultural shows — Dasara in Mangalore combines temple ritual with spectacular public celebration.",
+    "description": "Dasara marks the triumph of good over evil and is celebrated across Mangalore with lights, processions and community programs.",
+    "story": "<p>Dasara in Mangalore is as much a civic festival as it is a religious observance. The streets around Kudroli and other temples glow with lights and decorations. Processions move at dusk with music and ritual; cultural programmes fill stages; charitable events and food distribution happen simultaneously. The festival carries an intensity: families visiting temples, school children performing dances, and older citizens watching the cultural programs with soft pride. The air is full of a sense of communal joy — of time spent together and of traditions renewed.</p><p>For travelers, Dasara reveals how rituals extend beyond religious boundaries to become shared public culture — a season when city life slows and neighbours swap stories and sweets under a canopy of lamp-lights.</p>"
+  },
+  {
+    "id": 5,
+    "name": "Yakshagana Nights",
+    "month": "Year-round (peak season: winter months)",
+    "location_short": "Open-air stages, temple courtyards across Tulunadu",
+    "mapQuery": "Yakshagana performances Tulunadu",
+    "hero": "https://www.savaari.com/blog/wp-content/uploads/2023/10/Yakshagana_art_form1.webp",
+    "gallery": [
+      "https://www.savaari.com/blog/wp-content/uploads/2023/10/Yakshagana_art_form1.webp",
+      "https://www.sahapedia.org/sites/default/files/styles/sp_page_banner_800x800/public/DSC_9550.jpg?itok=YiZ53FWD"
+    ],
+    "teaser": "A vibrant night-long dance-drama where epics are retold with thunderous drumming and extraordinary costumes.",
+    "description": "Yakshagana is an iconic theater form of coastal Karnataka blending music, dialogue, dance and elaborate costume.",
+    "story": "<p>Yakshagana is an immersive experience that feels simultaneously ancient and immediate. The night slowly fills with light, the drumbeats intensify, and performers move with a theatrical energy that draws the audience into epic narratives. The costumes — massive headgear, painted faces and embroidered costumes — are part myth and part theatre-craft. Performances can last many hours, and attending one requires nothing more than patience and a willingness to be transported. The music and the actor's dialogues are an ancient oral tradition, memorized and reinterpreted with each generation.</p><p>For the at-home viewer, Yakshagana connects place and story: the local cliffs, rivers and temples appear again as backdrops in these epics, making the performance a geography of cultural memory.</p>"
+  },
+  {
+    "id": 6,
+    "name": "Mangaluru Food & Harvest Fairs",
+    "month": "Monsoon & post-monsoon fairs (Jun–Dec)",
+    "location_short": "Various market grounds & temple precincts",
+    "mapQuery": "Mangalore food festival",
+    "hero": "https://mangaloreheritage.com/wp-content/uploads/2020/05/collage-food-1080x675.jpg",
+    "gallery": [
+      "https://mangaloreheritage.com/wp-content/uploads/2020/05/collage-food-1080x675.jpg",
+      "https://bwc.besant.edu.in/oldcdn/images/Ati_1.width-800.jpg"
+    ],
+    "teaser": "Seasonal food fairs celebrating coastal cuisine, traditional snacks and a market of local produce.",
+    "description": "Local fairs combine food stalls, cooking demonstrations and harvest celebrations that highlight Tulunadu's culinary identity.",
+    "story": "<p>Food and harvest fairs in Mangalore are celebrations of abundance. Stalls lined with steaming plates and fragrant spices, women stirring large pots of traditional dishes, and small family businesses showing centuries-old recipes — these fairs are a sensory education. The fairs usually coincide with harvest cycles and temple festivities, making them an essential stop for anyone who wants to taste the region's authentic flavors. Beyond the food are performances, craft stalls and demonstrations that explain the deeper cultural rhythms of coastal life.</p><p>Travelers leave with more than memories: they leave with new recipes, small jars of spice mixes and a better sense of how food knits communities together.</p>"
+  }
+]

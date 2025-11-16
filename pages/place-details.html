@@ -1,42 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Place Details | Dakshina Kannada Tourism</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Place Details</title>
 
-  <link rel="stylesheet" href="../css/theme.css" />
-  <link rel="stylesheet" href="../css/navbar.css" />
-  <link rel="stylesheet" href="../css/place-details.css" />
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/place-details.css">
+
+  <script src="https://kit.fontawesome.com/a2e0e9c6c0.js" crossorigin="anonymous"></script>
 </head>
+
 <body>
-  <div id="navbar-container"></div>
-
-  <section class="place-hero">
-    <img id="hero-img" src="" alt="Place Image" />
-    <div class="hero-overlay">
-      <h1 id="hero-title">Loading...</h1>
-      <p id="hero-tagline"></p>
-    </div>
-  </section>
-
-  <section class="details-section">
-    <div class="content-container">
-      <div class="about" id="place-desc">Loading details...</div>
-    </div>
-  </section>
-
-  <section class="gallery-section">
-    <h2>Gallery</h2>
-    <div class="gallery" id="gallery"></div>
-  </section>
-
-  <section class="map-section">
-    <h2>Location</h2>
-    <iframe id="place-map" allowfullscreen loading="lazy"></iframe>
-  </section>
-
   <script src="../js/include-navbar.js"></script>
+  <section id="place-banner">
+    <img id="banner-img" src="" alt="Place Banner">
+    <div class="banner-text">
+      <h1 id="place-title"></h1>
+      <p id="place-tagline"></p>
+    </div>
+  </section>
+
+  <section id="place-wrapper">
+    <div id="place-left">
+
+      <h2>About <span id="about-title"></span></h2>
+      <div id="place-description"></div>
+
+      <h3>History</h3>
+      <p id="place-history"></p>
+
+      <h3>Highlights</h3>
+      <ul id="place-highlights"></ul>
+
+      <h3>Things To Do</h3>
+      <ul id="place-things"></ul>
+
+      <h3>Visitor Tips</h3>
+      <ul id="place-tips"></ul>
+
+      <h3>Festivals</h3>
+      <ul id="place-festivals"></ul>
+
+      <h3>Photo Gallery</h3>
+      <div id="place-gallery"></div>
+
+      <h3>FAQs</h3>
+      <div id="place-faq"></div>
+
+    </div>
+    <div id="place-map">
+      <iframe id="map-frame" width="100%" height="350" style="border:0;" allowfullscreen loading="lazy"></iframe>
+    </div>
+
+  </section>
+
   <script src="../js/place-details.js"></script>
 </body>
 </html>

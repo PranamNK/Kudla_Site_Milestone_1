@@ -1,84 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* HERO SECTION */
 .hero {
   height: 100vh;
-   background: 
-    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
-    url("https://www.hdwallpapers.in/download/ocean_waves_palm_trees_on_beach_sand_in_light_yellow_sky_background_during_sunset_4k_hd_sunset-HD.jpg");
-  background-repeat: no-repeat; 
-  background-size: cover; 
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.55)),
+    url("https://www.gohawaii.com/sites/default/files/styles/image_gallery_bg_xl/public/hero-unit-images/09409_SunsetBeachOahu.jpg.webp?itok=qhsAEWF9");
+  background-size: cover;
+  background-position: center;
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  color: #fff;
+  color: white;
+  padding: 20px;
 }
 
-.hero h1 {
-  font-family: var(--font-heading);
-  font-size: 3rem;
-  margin-bottom: 0.5rem;
+.hero-content h1 {
+  font-size: 3.6rem;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
-.hero p {
-  font-size: 1.2rem;
-  font-family: var(--font-sub);
+.tagline {
+  font-family: "Playfair Display", serif;
+  font-size: 2.3rem;
+  margin-bottom: 10px;
+}
+
+.hero-sub {
+  font-size: 1.1rem;
+  margin-top: 10px;
 }
 
 .scroll-btn {
-  background: #fff;
-  color: var(--orange-dark);
+  background: white;
+  color: #d45b00;
+  padding: 10px 25px;
+  border-radius: 50px;
   border: none;
-  padding: 0.8rem 1.6rem;
-  border-radius: 30px;
-  font-family: var(--font-sub);
   font-weight: 600;
+  margin-top: 25px;
   cursor: pointer;
-  margin-top: 1.5rem;
-  transition: 0.3s;
-}
-.scroll-btn:hover {
-  background: var(--orange-dark);
-  color: #fff;
 }
 
-.login-section {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background: #fff;
+/* BLUR WHEN PANEL OPENS */
+.wrap-blur.active {
+  filter: blur(6px);
+  transition: 0.3s ease;
 }
 
-.login-section h2 {
-  font-family: var(--font-heading);
-  margin-bottom: 1rem;
-  color: var(--orange-dark);
+/* BACKDROP */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s ease;
+  z-index: 900;
 }
 
-.login-form {
-  display: flex;
-  flex-direction: column;
-  width: 280px;
+.backdrop.active {
+  opacity: 1;
+  pointer-events: all;
 }
 
-.login-form input {
-  margin-bottom: 1rem;
-  padding: 0.7rem;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  outline: none;
+/* LOGIN PANEL */
+.login-panel {
+  position: fixed;
+  right: -420px;
+  top: 0;
+  width: 380px;
+  height: 100vh;
+  background: #fff7ef;
+  padding: 30px;
+  transition: 0.35s ease;
+  box-shadow: -8px 0 25px rgba(0,0,0,0.2);
+  z-index: 1000;
 }
 
-.login-btn {
-  background: var(--orange-mid);
-  color: white;
+.login-panel.active {
+  right: 0;
+}
+
+.close-btn {
   border: none;
-  padding: 0.8rem;
-  border-radius: 6px;
-  font-family: var(--font-sub);
+  background: transparent;
+  font-size: 28px;
   cursor: pointer;
-  transition: 0.3s;
+  float: right;
 }
-.login-btn:hover {
-  background: var(--orange-dark);
+
+.field {
+  margin-top: 18px;
+}
+
+.field label {
+  color: #7a4e2a;
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.field input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ffd9b4;
+  border-radius: 8px;
+  background: white;
+  font-size: 1rem;
+}
+
+/* BUTTONS */
+.btn.primary {
+  width: 100%;
+  background: linear-gradient(90deg, #ff9a3d, #ff6400);
+  border: none;
+  padding: 12px;
+  border-radius: 40px;
+  font-size: 1.1rem;
+  color: white;
+  margin-top: 25px;
+  cursor: pointer;
+}
+
+.btn.ghost {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  margin-top: 15px;
+  color: #d45b00;
+  cursor: pointer;
+}
+
+.login-footer {
+  margin-top: 20px;
+  text-align: center;
+  color: #7f4e28;
+}
+
+.login-footer a {
+  color: #d45b00;
+  font-weight: 600;
 }

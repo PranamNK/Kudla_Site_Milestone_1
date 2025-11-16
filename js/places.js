@@ -35,10 +35,8 @@ document.addEventListener("DOMContentLoaded", async () => {
       });
     }
 
-    // Search functionality
     searchInput.addEventListener("input", e => renderPlaces(e.target.value));
 
-    // Initial load
     renderPlaces();
   } catch (err) {
     console.error("Error loading places:", err);

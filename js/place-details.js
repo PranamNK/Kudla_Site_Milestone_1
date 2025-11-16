@@ -1,70 +1,78 @@
 document.addEventListener("DOMContentLoaded", async () => {
   const params = new URLSearchParams(window.location.search);
   const placeName = params.get("name");
-  if (!placeName) return;
 
-  const title = document.getElementById("hero-title");
-  const tagline = document.getElementById("hero-tagline");
-  const heroImg = document.getElementById("hero-img");
-  const desc = document.getElementById("place-desc");
-  const gallery = document.getElementById("gallery");
-  const mapFrame = document.getElementById("place-map");
+  if (!placeName) {
+    alert("No place selected!");
+    return;
+  }
 
-  try {
-    const res = await fetch("../assets/data/placeDetails.json");
-    const data = await res.json();
-    let place = data.find(p => p.name.toLowerCase() === placeName.toLowerCase());
+  const data = await fetch("../assets/data/placeDetails.json")
+    .then(res => res.json())
+    .catch(err => console.error("JSON Load Error:", err));
 
-    if (!place) {
-      // fallback to short list if not found
-      const res2 = await fetch("../assets/data/places.json");
-      const fallback = await res2.json();
-      place = fallback.find(p => p.name.toLowerCase() === placeName.toLowerCase());
-    }
+  const place = data.find(p => p.name.toLowerCase() === placeName.toLowerCase());
 
-    if (!place) {
-      title.textContent = "Place not found";
-      return;
-    }
+  if (!place) {
+    document.body.innerHTML = "<h2>Place not found.</h2>";
+    return;
+  }
 
-    // Hero
-    heroImg.src = (place.gallery && place.gallery[0]) || place.img;
-    title.textContent = place.name;
-    tagline.textContent = place.overview || place.desc;
+  document.getElementById("banner-img").src = place.gallery?.[0] || place.img;
+  document.getElementById("place-title").textContent = place.name;
+  document.getElementById("place-tagline").textContent = place.tagline || "";
+  document.getElementById("about-title").textContent = place.name;
 
-    // About section
-    let content = `
-      <h2>About ${place.name}</h2>
-      <p>${place.history || place.desc}</p>
+  const descContainer = document.getElementById("place-description");
+  place.description.forEach(paragraph => {
+    const p = document.createElement("p");
+    p.innerHTML = paragraph;
+    descContainer.appendChild(p);
+  });
+
+  document.getElementById("place-history").textContent = place.history;
+
+  populateList("place-highlights", place.highlights);
+
+  populateList("place-things", place.thingsToDo);
+
+  populateList("place-tips", place.tips);
+
+  populateList("place-festivals", place.festivals);
+
+  const gal = document.getElementById("place-gallery");
+  place.gallery.forEach(img => {
+    const image = document.createElement("img");
+    image.src = img;
+    gal.appendChild(image);
+  });
+
+  document.getElementById("map-frame").src = place.mapEmbed;
+
+  const faqBox = document.getElementById("place-faq");
+  place.faq.forEach(f => {
+    const item = document.createElement("div");
+    item.classList.add("faq-item");
+
+    item.innerHTML = `
+      <div class="faq-question">• ${f.q}</div>
+      <div class="faq-answer">${f.a}</div>
     `;
 
-    if (place.highlights) {
-      content += `
-        <h3>Highlights:</h3>
-        <ul>${place.highlights.map(h => `<li>${h}</li>`).join("")}</ul>`;
-    }
+    item.querySelector(".faq-question").addEventListener("click", () => {
+      const ans = item.querySelector(".faq-answer");
+      ans.style.display = ans.style.display === "block" ? "none" : "block";
+    });
 
-    if (place.activities) {
-      content += `
-        <h3>Things to Do:</h3>
-        <ul>${place.activities.map(a => `<li>${a}</li>`).join("")}</ul>`;
-    }
-
-    desc.innerHTML = content;
-
-    // Gallery
-    gallery.innerHTML = (place.gallery || [place.img])
-      .map(url => `<img src="${url}" alt="${place.name}">`)
-      .join("");
-
-    // Map
-    if (place.map) {
-      mapFrame.src = place.map;
-    } else {
-      mapFrame.outerHTML = "<p style='color:#777;'>Map unavailable for this place.</p>";
-    }
-
-  } catch (err) {
-    console.error("Error loading place details:", err);
-  }
+    faqBox.appendChild(item);
+  });
 });
+
+function populateList(id, items = []) {
+  const ul = document.getElementById(id);
+  items.forEach(i => {
+    const li = document.createElement("li");
+    li.textContent = i;
+    ul.appendChild(li);
+  });
+}

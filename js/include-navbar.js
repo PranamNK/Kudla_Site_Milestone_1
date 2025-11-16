@@ -23,5 +23,5 @@ document.addEventListener("DOMContentLoaded", () => {
         if (linkPage === currentPage) link.classList.add("active");
       });
     })
-    .catch(err => console.error("❌ Navbar Load Error:", err));
+    .catch(err => console.error(" Navbar Load Error:", err));
 });

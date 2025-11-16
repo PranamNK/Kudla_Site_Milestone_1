@@ -1,30 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog Details | Dakshina Kannada Tourism</title>
+  <meta charset="UTF-8">
+  <title>Blog Details | DK Tourism</title>
 
-  <link rel="stylesheet" href="../css/theme.css" />
-  <link rel="stylesheet" href="../css/navbar.css" />
-  <link rel="stylesheet" href="../css/blog.css" />
+  <link rel="stylesheet" href="../css/navbar.css">
+  <link rel="stylesheet" href="../css/theme.css">
+  <link rel="stylesheet" href="../css/blog-details.css">
 </head>
+
 <body>
-  <script src="../js/include-navbar.js"></script>
 
-  <section class="blog-section">
-    <div class="blog-header">
-      <h2 id="blog-title"></h2>
-      <p id="blog-meta" style="color:#777;"></p>
+  <div id="navbar-container"></div>
+
+  <header class="blog-hero">
+    <img id="blog-image" alt="">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1 id="blog-title">Loading...</h1>
+      <p class="meta"><span id="blog-author"></span> • <span id="blog-date"></span></p>
+      <p class="excerpt" id="blog-excerpt"></p>
     </div>
+  </header>
 
-    <div id="blog-content" style="max-width:800px;margin:0 auto;line-height:1.7;"></div>
-  </section>
+  <main class="blog-main">
+    <article id="blog-content"></article>
+  </main>
 
-  <footer>
-    <p>© 2025 Dakshina Kannada Tourism | Crafted with ❤️</p>
-  </footer>
-
+  <script src="../js/include-navbar.js"></script>
   <script src="../js/blog-details.js"></script>
 </body>
+
 </html>

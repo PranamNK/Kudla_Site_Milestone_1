@@ -1,4 +1,3 @@
-// Dynamically inject navbar
 document.addEventListener("DOMContentLoaded", () => {
   const navbarContainer = document.createElement("div");
   navbarContainer.id = "navbar-container";
@@ -9,7 +8,6 @@ document.addEventListener("DOMContentLoaded", () => {
     .then(html => {
       navbarContainer.innerHTML = html;
 
-      // Highlight the active page
       const currentPage = window.location.pathname.split("/").pop();
       const links = navbarContainer.querySelectorAll(".nav-link");
 

@@ -1,4 +1,3 @@
-/* -------------- theme variables -------------- */
 :root {
   --yellow: #F7FD04;
   --orange-light: #F9B208;
@@ -14,7 +13,6 @@
   --modal-overlay: rgba(0,0,0,0.6);
 }
 
-/* -------------- reset -------------- */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html, body { height: 100%; }
 body {
@@ -25,7 +23,6 @@ body {
   -moz-osx-font-smoothing:grayscale;
 }
 
-/* -------------- HERO SECTION -------------- */
 .hero {
   height: 100vh;
   background: var(--bg-hero);
@@ -65,7 +62,6 @@ body {
 }
 .scroll-btn:hover { background: var(--orange-dark); color: #fff; transform: translateY(-3px); }
 
-/* -------------- LOGIN SECTION -------------- */
 .login-section {
   min-height: 100vh;
   display: flex;
@@ -108,12 +104,11 @@ body {
 }
 .login-btn:hover { background: var(--orange-dark); transform: translateY(-2px); }
 
-/* -------------- PLACES SECTION (grid fallback) -------------- */
 .places-section {
   padding: 3rem 1.5rem;
   background: var(--bg-places);
   text-align: center;
-  display: none; /* shown after auth in this flow */
+  display: none;
 }
 .places-section h2 {
   font-family: var(--font-heading);
@@ -141,24 +136,22 @@ body {
 .place-info h3 { font-family: var(--font-sub); color: var(--orange-dark); margin-bottom: 0.25rem; }
 .place-info p { font-size: 0.9rem; color: #555; }
 
-/* -------------- Swiper-specific (popped-out center card) -------------- */
-/* These rules apply if you use Swiper markup (.swiper, .swiper-slide) */
 .swiper {
   width: 85%;
   max-width: 1100px;
   margin: 40px auto;
-  padding-bottom: 40px; /* space for pagination */
+  padding-bottom: 40px; 
   overflow: visible;
 }
 .swiper-wrapper {
-  align-items: center; /* keep slides vertically centered */
+  align-items: center; 
 }
 .swiper-slide {
   background: #fff;
   color: var(--text-dark);
   border-radius: 18px;
   overflow: hidden;
-  width: 340px; /* default slide width; Swiper will adapt if slidesPerView 'auto' */
+  width: 340px; 
   transform: scale(0.85);
   transition: transform 0.45s cubic-bezier(.2,.9,.3,1), box-shadow 0.35s ease;
   box-shadow: 0 6px 18px rgba(0,0,0,0.08);
@@ -167,14 +160,12 @@ body {
 .swiper-slide .place-info { padding: 14px 16px; background: rgba(255,255,255,0.98); }
 .swiper-slide .place-info h3 { color: var(--orange-dark); font-size: 1.15rem; margin-bottom: 6px; }
 
-/* Active / center slide looks "popped-out" */
 .swiper-slide-active {
   transform: scale(1.04);
   box-shadow: 0 20px 50px rgba(0,0,0,0.25);
   z-index: 11;
 }
 
-/* Navigation color */
 .swiper-button-next,
 .swiper-button-prev { 
   color: var(--orange-dark);
@@ -188,7 +179,6 @@ body {
   z-index: 20; 
 }
 
-/* Hover effect */
 .swiper-button-next:hover,
 .swiper-button-prev:hover {
   background: var(--orange-mid);
@@ -200,11 +190,9 @@ body {
   font-size: 18px;
 }
 
-/* Pagination bullets */
 .swiper-pagination-bullet { background: rgba(0,0,0,0.2); opacity: 1; }
 .swiper-pagination-bullet-active { background: var(--orange-mid); }
 
-/* -------------- Popup modal (expanded card view) -------------- */
 .popup {
   display: none;
   position: fixed;
@@ -230,7 +218,7 @@ body {
 .popup-content h3 { font-family: var(--font-heading); color: var(--orange-dark); margin-bottom: 0.5rem; }
 .popup-content p { color: #444; line-height: 1.6; }
 
-/* close button: use dark/orange color so it's visible on white modal */
+
 .close-btn {
   position: absolute;
   top: 12px;
@@ -248,10 +236,8 @@ body {
   border: none;
 }
 
-/* small animation */
 @keyframes popupIn { from { transform: translateY(10px) scale(0.98); opacity: 0 } to { transform: translateY(0) scale(1); opacity: 1 } }
 
-/* -------------- responsive tweaks -------------- */
 @media (max-width: 900px) {
   .swiper-slide { width: 280px; }
   .hero h1 { font-size: 2.4rem; }

@@ -5,8 +5,8 @@ export async function loadSection(dataUrl, templateUrl, containerSelector, onCli
       fetch(templateUrl)
     ]);
 
-    if (!dataRes.ok) throw new Error(`❌ Could not load ${dataUrl}`);
-    if (!templateRes.ok) throw new Error(`❌ Could not load ${templateUrl}`);
+    if (!dataRes.ok) throw new Error(` Could not load ${dataUrl}`);
+    if (!templateRes.ok) throw new Error(` Could not load ${templateUrl}`);
 
     const data = await dataRes.json();
     const template = await templateRes.text();
@@ -29,6 +29,6 @@ export async function loadSection(dataUrl, templateUrl, containerSelector, onCli
       container.appendChild(card);
     });
   } catch (err) {
-    console.error("❌ Data Load Error:", err);
+    console.error(" Data Load Error:", err);
   }
 }

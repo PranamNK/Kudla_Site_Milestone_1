@@ -1,42 +1,28 @@
 document.addEventListener("DOMContentLoaded", async () => {
   const params = new URLSearchParams(window.location.search);
-  const placeName = params.get("name");
+  const id = params.get("id");
 
-  const title = document.getElementById("place-title");
-  const desc = document.getElementById("place-desc");
-  const image = document.getElementById("place-img");
-  const locationLink = document.getElementById("place-location");
+  const titleEl = document.getElementById("blog-title");
+  const authorEl = document.getElementById("blog-author");
+  const dateEl = document.getElementById("blog-date");
+  const excerptEl = document.getElementById("blog-excerpt");
+  const contentEl = document.getElementById("blog-content");
+  const imageEl = document.getElementById("blog-image");
 
-  if (!placeName) {
-    title.textContent = "Place not found.";
+  const res = await fetch("../assets/data/blogs.json");
+  const blogs = await res.json();
+
+  const blog = blogs.find(b => b.id == id);
+
+  if (!blog) {
+    titleEl.textContent = "Blog Not Found";
     return;
   }
 
-  try {
-    const response = await fetch("../assets/data/places.json");
-    const places = await response.json();
-
-    // Find matching place
-    const place = places.find(p => p.name.toLowerCase() === placeName.toLowerCase());
-
-    if (!place) {
-      title.textContent = "Place not found.";
-      return;
-    }
-
-    // Update content dynamically
-    title.textContent = place.name;
-    desc.textContent = place.desc;
-    image.src = place.img;
-    image.alt = place.name;
-
-    // Auto-generate Google Maps search link
-    const mapsQuery = encodeURIComponent(place.name + " Mangalore");
-    locationLink.href = `https://www.google.com/maps?q=${mapsQuery}`;
-    locationLink.textContent = "View on Google Maps";
-
-  } catch (err) {
-    console.error("❌ Error loading place details:", err);
-    title.textContent = "Error loading place details.";
-  }
+  imageEl.src = blog.image;
+  titleEl.textContent = blog.title;
+  authorEl.textContent = blog.author;
+  dateEl.textContent = blog.date;
+  excerptEl.textContent = blog.excerpt;
+  contentEl.innerHTML = blog.content;
 });
